@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Guitar      Lavka Final UI</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  < div class="gl-container">
+    <!-- Top bar -->
+    <div class="gl-topbar">
+      <div>
+        Ваш город: <span class="city">Самара</span>
+      </div>
+      <div class="gl-icons">
+        <!-- WhatsApp SVG -->
+        <svg tabindex="0" title="WhatsApp" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.029-.967-.272-.099-.471-.148-.669.15-.198.297-.767.967-.941 1.166-.173.198-.347.223-.644.074-.297-.149-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.521.151-.174.2-.298.3-.497.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51l-.571-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.066 2.875 1.216 3.074.149.198 2.1 3.199 5.077 4.463.709.306 1.262.489 1.694.625.712.227 1.359.195 1.87.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.075-.124-.272-.198-.571-.347zm-5.421 6.318h-.001a8.77 8.77 0 01-4.73-1.385l-.341-.202-3.512.917.937-3.421-.222-.351a8.767 8.767 0 01-1.335-4.674c.001-4.822 3.927-8.749 8.75-8.749 2.337 0 4.528.911 6.186 2.571a8.706 8.706 0 012.554 6.18c-.002 4.822-3.928 8.749-8.751 8.749zm7.158-15.908A10.451 10.451 0 0012.051 2C6.495 2 2 6.495 2 12.051a10.44 10.44 0 001.528 5.404L2 22l4.685-1.234a10.49 10.49 0 005.366 1.458h.005c5.555 0 10.05-4.495 10.051-10.05a10.42 10.42 0 00-3.061-7.673z"/></svg>
+        <!-- Telegram SVG -->
+         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M320 72C183 72 72 183 72 320C72 457 183 568 320 568C457 568 568 457 568 320C568 183 457 72 320 72zM435 240.7C431.3 279.9 415.1 375.1 406.9 419C403.4 437.6 396.6 443.8 390 444.4C375.6 445.7 364.7 434.9 350.7 425.7C328.9 411.4 316.5 402.5 295.4 388.5C270.9 372.4 286.8 363.5 300.7 349C304.4 345.2 367.8 287.5 369 282.3C369.2 281.6 369.3 279.2 367.8 277.9C366.3 276.6 364.2 277.1 362.7 277.4C360.5 277.9 325.6 300.9 258.1 346.5C248.2 353.3 239.2 356.6 231.2 356.4C222.3 356.2 205.3 351.4 192.6 347.3C177.1 342.3 164.7 339.6 165.8 331C166.4 326.5 172.5 322 184.2 317.3C256.5 285.8 304.7 265 328.8 255C397.7 226.4 412 221.4 421.3 221.2C423.4 221.2 427.9 221.7 430.9 224.1C432.9 225.8 434.1 228.2 434.4 230.8C434.9 234 435 237.3 434.8 240.6z"/></svg>
+        <!-- VK SVG -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M127.5 127.5C96 159 96 209.7 96 311L96 329C96 430.3 96 481 127.5 512.5C159 544 209.7 544 311 544L328.9 544C430.3 544 481 544 512.4 512.5C543.8 481 544 430.3 544 329L544 311.1C544 209.7 544 159 512.5 127.6C481 96.2 430.3 96 329 96L311 96C209.7 96 159 96 127.5 127.5zM171.6 232.3L222.7 232.3C224.4 317.8 262.1 354 292 361.5L292 232.3L340.2 232.3L340.2 306C369.7 302.8 400.7 269.2 411.1 232.3L459.3 232.3C455.4 251.5 447.5 269.6 436.2 285.6C424.9 301.6 410.5 315.1 393.7 325.2C412.4 334.5 428.9 347.6 442.1 363.7C455.3 379.8 465 398.6 470.4 418.7L417.4 418.7C412.5 401.2 402.6 385.6 388.8 373.7C375 361.8 358.1 354.3 340.1 352.1L340.1 418.7L334.3 418.7C232.2 418.7 174 348.7 171.5 232.2z"/></svg>
+        <!-- Card wiber SVG -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M508.3 113.9C495.6 102.2 444.2 64.9 329.6 64.4C329.6 64.4 194.5 56.3 128.7 116.7C92.1 153.3 79.2 207 77.8 273.5C76.4 340 74.7 464.6 194.8 498.4L194.9 498.4L194.8 550C194.8 550 194 570.9 207.8 575.1C224.4 580.3 234.2 564.4 250.1 547.3C258.8 537.9 270.8 524.1 279.9 513.6C362.1 520.5 425.2 504.7 432.4 502.4C449 497 542.9 485 558.1 360.4C573.9 231.8 550.5 150.6 508.3 113.9zM522.2 351C509.3 455 433.2 461.6 419.2 466.1C413.2 468 357.7 481.8 288 477.3C288 477.3 236 540 219.8 556.3C214.5 561.6 208.7 561.1 208.8 550.6C208.8 543.7 209.2 464.9 209.2 464.9L209.2 464.9C107.4 436.7 113.4 330.6 114.5 275.1C115.6 219.6 126.1 174.1 157.1 143.5C212.8 93 327.5 100.5 327.5 100.5C424.4 100.9 470.8 130.1 481.6 139.9C517.3 170.5 535.5 243.7 522.2 351zM383.2 270.2C383.6 278.8 370.7 279.4 370.3 270.8C369.2 248.8 358.9 238.1 337.7 236.9C329.1 236.4 329.9 223.5 338.4 224C366.3 225.5 381.8 241.5 383.2 270.2zM403.5 281.5C404.5 239.1 378 205.9 327.7 202.2C319.2 201.6 320.1 188.7 328.6 189.3C386.6 193.5 417.5 233.4 416.4 281.8C416.3 290.4 403.3 290 403.5 281.5zM450.5 294.9C450.6 303.5 437.6 303.6 437.6 295C437 213.5 382.7 169.1 316.8 168.6C308.3 168.5 308.3 155.7 316.8 155.7C390.5 156.2 449.8 207.1 450.5 294.9zM439.2 393L439.2 393.2C428.4 412.2 408.2 433.2 387.4 426.5L387.2 426.2C366.1 420.3 316.4 394.7 285 369.7C268.8 356.9 254 341.8 242.6 327.3C232.3 314.4 221.9 299.1 211.8 280.7C190.5 242.2 185.8 225 185.8 225C179.1 204.2 200 184 219.1 173.2L219.3 173.2C228.5 168.4 237.3 170 243.2 177.1C243.2 177.1 255.6 191.9 260.9 199.2C265.9 206 272.6 216.9 276.1 223C282.2 233.9 278.4 245 272.4 249.6L260.4 259.2C254.3 264.1 255.1 273.2 255.1 273.2C255.1 273.2 272.9 340.5 339.4 357.5C339.4 357.5 348.5 358.3 353.4 352.2L363 340.2C367.6 334.2 378.7 330.4 389.6 336.5C404.3 344.8 423 357.7 435.4 369.4C442.4 375.1 444 383.8 439.2 393z"/></svg>
+        <!-- Youtube SVG -->
+        <svg tabindex="0" title="YouTube" viewBox="0 0 24 24"><path d="M23.498 6.186a2.992 2.992 0 0 0-2.112-2.112C19.678 3.5 12 3.5 12 3.5s-7.678 0-9.386.574A2.992 2.992 0 0 0 .502 6.186C0 7.894 0 12 0 12s0 4.106.502 5.814a2.992 2.992 0 0 0 2.112 2.112C4.322 20.5 12 20.5 12 20.5s7.678 0 9.386-.574a2.992 2.992 0 0 0 2.112-2.112c.502-1.708.502-5.814.502-5.814s0-4.106-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+        <!-- Phone insta SVG -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640"><path d="M320.3 205C256.8 204.8 205.2 256.2 205 319.7C204.8 383.2 256.2 434.8 319.7 435C383.2 435.2 434.8 383.8 435 320.3C435.2 256.8 383.8 205.2 320.3 205zM319.7 245.4C360.9 245.2 394.4 278.5 394.6 319.7C394.8 360.9 361.5 394.4 320.3 394.6C279.1 394.8 245.6 361.5 245.4 320.3C245.2 279.1 278.5 245.6 319.7 245.4zM413.1 200.3C413.1 185.5 425.1 173.5 439.9 173.5C454.7 173.5 466.7 185.5 466.7 200.3C466.7 215.1 454.7 227.1 439.9 227.1C425.1 227.1 413.1 215.1 413.1 200.3zM542.8 227.5C541.1 191.6 532.9 159.8 506.6 133.6C480.4 107.4 448.6 99.2 412.7 97.4C375.7 95.3 264.8 95.3 227.8 97.4C192 99.1 160.2 107.3 133.9 133.5C107.6 159.7 99.5 191.5 97.7 227.4C95.6 264.4 95.6 375.3 97.7 412.3C99.4 448.2 107.6 480 133.9 506.2C160.2 532.4 191.9 540.6 227.8 542.4C264.8 544.5 375.7 544.5 412.7 542.4C448.6 540.7 480.4 532.5 506.6 506.2C532.8 480 541 448.2 542.8 412.3C544.9 375.3 544.9 264.5 542.8 227.5zM495 452C487.2 471.6 472.1 486.7 452.4 494.6C422.9 506.3 352.9 503.6 320.3 503.6C287.7 503.6 217.6 506.2 188.2 494.6C168.6 486.8 153.5 471.7 145.6 452C133.9 422.5 136.6 352.5 136.6 319.9C136.6 287.3 134 217.2 145.6 187.8C153.4 168.2 168.5 153.1 188.2 145.2C217.7 133.5 287.7 136.2 320.3 136.2C352.9 136.2 423 133.6 452.4 145.2C472 153 487.1 168.1 495 187.8C506.7 217.3 504 287.3 504 319.9C504 352.5 506.7 422.6 495 452z"/></svg>
+      </div>
+      <div class="gl-phone">
+        <span>8 (800) 100 26 80</span>
+        <span>ЕЖЕДНЕВНО</span>
+        <span>10:00–20:00</span>
+      </div>
+    </div>
+    <!-- Main logo and search/favs -->
+    <div class="gl-main">
+      <!-- Search -->
+      <div class="gl-search">
+        <button class="search-btn" type="button" id="openSearch">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" stroke="#fff" stroke-width="2" fill="none"/><line x1="16" y1="16" x2="21" y2="21" stroke="#fff" stroke-width="2"/></svg>
+          <span style="font-size:18px;">поиск</span>
+        </button>
+      </div>
+      <!-- Logo (one line with strings) -->
+      <div class="gl-logo-block">
+        <div class="gl-logo-strings">
+          <div></div><div></div><div></div><div></div><div></div>
+        </div>
+        <div class="gl-logo-text">
+          Guitar <br> Lavka
+        </div>
+      </div>
+      <!-- Favorites/Cart -->
+      <div class="gl-favs">
+        <!-- Heart SVG (favorite) -->
+        <svg tabindex="0" title="Favorite"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+        <!-- Card SVG (simple credit card icon) -->
+        <svg tabindex="0" title="Cart"><rect x="2" y="6" width="20" height="12" rx="2" fill="#fff"/><rect x="4" y="14" width="6" height="2" fill="#18171b"/></svg>
+      </div>
+    </div>
+    <!-- Navigation -->
+    <div class="gl-nav">
+      <span>КАТАЛОГ</span>
+      <span>УСЛУГИ</span>
+      <span>О НАС</span>
+      <span>ДОСТАВКА</span>
+      <span>ОТЗЫВЫ</span>
+      <span>ОБУЧЕНИЕ</span>
+      <span>КОНТАКТЫ</span>
+      <span>ОПТ</span>
+    </div>
+  </div>
+  <!-- SWIPER (IMAGE + OVERLAY) -->
+  <div class="swiper-section">
+    <img class="swiper-img" src="./icons/gtr.jpg" alt="">
+    <button class="swiper-arrow left" aria-label="Previous">
+      <svg viewBox="0 0 24 24"><polyline points="16 4 8 12 16 20" stroke="#d9d9d9" stroke-width="2" fill="none"/></svg>
+    </button>
+    <div class="swiper-content">
+      <h2>Takamine</h2>
+      <div class="guitar-type">гитара</div>
+      <div class="guitar-desc">винтажная 12-струнная</div>
+      <div class="guitar-code">GJ72CE-12BSB</div>
+      <button class="swiper-btn">подробнее</button>
+    </div>
+    <button class="swiper-arrow right" aria-label="Next">
+      <svg viewBox="0 0 24 24"><polyline points="8 4 16 12 8 20" stroke="#d9d9d9" stroke-width="2" fill="none"/></svg>
+    </button>
+  </div>
+  <!-- Search Modal -->
+  <div class="search-modal-bg" id="searchModalBg">
+    <div class="search-modal">
+      <label for="searchInput">Qidirish</label>
+      <input type="text" id="searchInput" placeholder="So‘zni kiriting...">
+      <button class="close-modal" id="closeSearch">Yopish</button>
+    </div>
+  </div>
+
+
+
+
+<div class="popular-products-section">
+  <div class="popular-title">
+    Популярные товары
+    <div class="popular-title-underline"></div>
+  </div>
+  <div class="popular-products-slider">
+    <button class="popular-arrow left" aria-label="Previous">
+      <svg viewBox="0 0 40 40" width="48" height="48"><polyline points="28,8 12,20 28,32" stroke="#b3b3b3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+    <div class="popular-products-list">
+      <!-- Product Card 1 -->
+      <div class="popular-product-card">
+        <img src="./images/sss.jpg" alt="">
+        <div class="popular-product-info">
+          <div class="popular-product-type">Укулеле</div>
+          <div class="popular-product-name">Enya EUC-MAD</div>
+          <div class="popular-product-bottom">
+            <div class="popular-product-oldprice">₽24 890</div>
+            <div class="popular-product-stars">
+              <span class="stars">★★★★★</span>
+              <span class="popular-product-reviews">7 отзывов</span>
+            </div>
+          </div>
+          <div class="popular-product-price">₽24 890</div>
+        </div>
+      </div>
+      <!-- Product Card 2 -->
+      <div class="popular-product-card">
+<img src="./images/sss.jpg" alt="">        <div class="popular-product-info">
+          <div class="popular-product-type">Укулеле</div>
+          <div class="popular-product-name">Enya EUC-MAD</div>
+          <div class="popular-product-bottom">
+            <div class="popular-product-oldprice">₽24 890</div>
+            <div class="popular-product-stars">
+              <span class="stars">★★★★★</span>
+              <span class="popular-product-reviews">7 отзывов</span>
+            </div>
+          </div>
+          <div class="popular-product-price">₽24 890</div>
+        </div>
+      </div>
+      <!-- Product Card 3 -->
+      <div class="popular-product-card">
+       <img src="./images/sss.jpg" alt="">
+        <div class="popular-product-info">
+          <div class="popular-product-type">Укулеле</div>
+          <div class="popular-product-name">Enya EUC-MAD</div>
+          <div class="popular-product-bottom">
+            <div class="popular-product-oldprice">₽24 890</div>
+            <div class="popular-product-stars">
+              <span class="stars">★★★★★</span>
+              <span class="popular-product-reviews">7 отзывов</span>
+            </div>
+          </div>
+          <div class="popular-product-price">₽24 890</div>
+        </div>
+      </div>
+      <!-- Product Card 4 -->
+      <div class="popular-product-card">
+       <img src="./images/sss.jpg" alt="">
+        <div class="popular-product-info">
+          <div class="popular-product-type">Укулеле</div>
+          <div class="popular-product-name">Enya EUC-MAD</div>
+          <div class="popular-product-bottom">
+            <div class="popular-product-oldprice">₽24 890</div>
+            <div class="popular-product-stars">
+              <span class="stars">★★★★★</span>
+              <span class="popular-product-reviews">7 отзывов</span>
+            </div>
+          </div>
+          <div class="popular-product-price">₽24 890</div>
+        </div>
+      </div>
+    </div>
+    <button class="popular-arrow right" aria-label="Next">
+      <svg viewBox="0 0 40 40" width="48" height="48"><polyline points="12,8 28,20 12,32" stroke="#b3b3b3" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </button>
+  </div>
+</div>
+
+
+
+  <script>
+    // Search Modal
+    const openBtn = document.getElementById('openSearch');
+    const closeBtn = document.getElementById('closeSearch');
+    const modalBg = document.getElementById('searchModalBg');
+    const input = document.getElementById('searchInput');
+    openBtn.onclick = function() {
+      modalBg.classList.add('active');
+      document.body.classList.add('modal-open');
+      setTimeout(()=>input.focus(), 100);
+    }
+    closeBtn.onclick = function() {
+      modalBg.classList.remove('active');
+      document.body.classList.remove('modal-open');
+    }
+    // ESC to close modal
+    window.addEventListener('keydown', function(e){
+      if(e.key === "Escape"){
+        modalBg.classList.remove('active');
+        document.body.classList.remove('modal-open');
+      }
+    });
+    // Click outside modal to close
+    modalBg.onclick = function(e) {
+      if(e.target === modalBg){ 
+        modalBg.classList.remove('active');
+        document.body.classList.remove('modal-open');
+      }
+    }
+    // Search functionality (console log)
+    input.addEventListener('keydown', function(e){
+      if(e.key === 'Enter'){
+        console.log('Qidirish: ' + input.value);
+        modalBg.classList.remove('active');
+        document.body.classList.remove('modal-open');
+      }
+    });
+  </script>
+</body>
+</html>
